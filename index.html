@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RICK OWENS - Luxury Fashion E-Commerce</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-wrapper">
+                <div class="logo">RICK OWENS</div>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="#" class="nav-link" onclick="scrollToNavSection('home', event)">HOME</a></li>
+                    <li><a href="#" class="nav-link" onclick="scrollToNavSection('collections', event)">COLLECTIONS</a></li>
+                    <li><a href="#" class="nav-link" onclick="scrollToNavSection('projects', event)">PROJECTS</a></li>
+                    <li><a href="#" class="nav-link" onclick="scrollToNavSection('about', event)">ABOUT</a></li>
+                    <li><a href="#" class="nav-link" onclick="scrollToNavSection('contact', event)">CONTACT</a></li>
+                </ul>
+                <div class="nav-icons">
+                    <button class="icon-btn search-btn" onclick="toggleSearch()">
+                        <img src="images/search.png" alt="Search" width="20" height="20">
+                    </button>
+                    <button class="icon-btn cart-btn" onclick="toggleCart()">
+                        <img src="images/cart.png" alt="Shopping Cart" width="20" height="20">
+                        <span class="cart-count" id="cartCount">0</span>
+                    </button>
+                </div>
+                <div class="hamburger" onclick="toggleMenu()">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero" style="background-image: url(''); background-size: cover; background-position: center;">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1 class="hero-title">TRANSCENDENCE THROUGH SHADOW</h1>
+                <p class="hero-subtitle">Dark. Bold. Uncompromising.</p>
+                <button class="cta-button" onclick="scrollToSection('collections')">EXPLORE COLLECTION</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Collections Section -->
+    <section id="collections" class="collections">
+        <div class="container">
+            <h2 class="section-title">NEW ARRIVALS</h2>
+            <div class="filter-bar">
+                <button class="filter-btn active" onclick="filterProducts('all')">All</button>
+                <button class="filter-btn" onclick="filterProducts('dresses')">Dresses</button>
+                <button class="filter-btn" onclick="filterProducts('tops')">Tops</button>
+                <button class="filter-btn" onclick="filterProducts('bottoms')">Bottoms</button>
+                <button class="filter-btn" onclick="filterProducts('accessories')">Accessories</button>
+            </div>
+            <div class="products-grid" id="productsGrid"></div>
+        </div>
+    </section>
+
+    <!-- Projects Gallery Section -->
+    <section id="projects" class="projects-gallery">
+        <div class="container">
+            <h2 class="section-title">PROJECT SHOWCASE</h2>
+            <p class="section-subtitle">Iconic Collections & Architectural Designs</p>
+            
+            <div class="projects-carousel">
+                <div class="carousel-track" id="carouselTrack">
+                    <div class="carousel-slide" style="background: linear-gradient(135deg, #2a2a2a 0%, #1a1a1a 100%);">
+                        <div class="slide-content">
+                            <div class="slide-image-container">
+                                <img src="" alt="The Draping Project" class="slide-image-img" style="display:none;">
+                                <div class="slide-image">🧥</div>
+                            </div>
+                            <h3>The Draping Project</h3>
+                            <p>Sculptural silhouettes exploring asymmetrical forms and architectural draping techniques</p>
+                        </div>
+                    </div>
+                    <div class="carousel-slide" style="background: linear-gradient(135deg, #1a1a1a 0%, #2a2a2a 100%);">
+                        <div class="slide-content">
+                            <div class="slide-image-container">
+                                <img src="" alt="Couture Collection" class="slide-image-img" style="display:none;">
+                                <div class="slide-image">👗</div>
+                            </div>
+                            <h3>Couture Collection</h3>
+                            <p>Hand-crafted gowns with extended proportions and deconstructed silhouettes</p>
+                        </div>
+                    </div>
+                    <div class="carousel-slide" style="background: linear-gradient(135deg, #2a2a2a 0%, #1a1a1a 100%);">
+                        <div class="slide-content">
+                            <div class="slide-image-container">
+                                <img src="" alt="Minimalist Tailoring" class="slide-image-img" style="display:none;">
+                                <div class="slide-image">👔</div>
+                            </div>
+                            <h3>Minimalist Tailoring</h3>
+                            <p>Precise tailoring combined with oversized proportions and dark aesthetic</p>
+                        </div>
+                    </div>
+                    <div class="carousel-slide" style="background: linear-gradient(135deg, #1a1a1a 0%, #2a2a2a 100%);">
+                        <div class="slide-content">
+                            <div class="slide-image-container">
+                                <img src="" alt="Accessory Series" class="slide-image-img" style="display:none;">
+                                <div class="slide-image">⭕</div>
+                            </div>
+                            <h3>Accessory Series</h3>
+                            <p>Statement pieces with architectural hardware and luxurious materials</p>
+                        </div>
+                    </div>
+                    <div class="carousel-slide" style="background: linear-gradient(135deg, #2a2a2a 0%, #1a1a1a 100%);">
+                        <div class="slide-content">
+                            <div class="slide-image-container">
+                                <img src="" alt="Dark Elegance" class="slide-image-img" style="display:none;">
+                                <div class="slide-image">🖤</div>
+                            </div>
+                            <h3>Dark Elegance</h3>
+                            <p>The essence of Rick Owens design culminated in one transcendent collection</p>
+                        </div>
+                    </div>
+                </div>
+
+                <button class="carousel-btn prev" onclick="prevSlide()">‹</button>
+                <button class="carousel-btn next" onclick="nextSlide()">›</button>
+
+                <div class="carousel-dots" id="carouselDots"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="about-content">
+            <div class="about-image" style="background-color: var(--medium-gray); padding: 2rem; border: 1px solid var(--light-gray); margin-bottom: 2rem;">
+                <img src="" alt="Rick Owens Brand" style="width: 100%; max-height: 400px; object-fit: cover; display: none;">
+                <div style="font-size: 6rem; text-align: center;">🎨</div>
+            </div>
+            <div class="about-text">
+                <h2>ABOUT RICK OWENS</h2>
+                <p>Since 1994, Rick Owens has been challenging the conventions of fashion. Merging luxury craftsmanship with avant-garde silhouettes, each piece represents a philosophy: darkness, minimalism, and transcendence.</p>
+                <p>Our collections are designed for those who understand that true luxury is found in the details, in the shadow, and in the boldness to be different.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">STAY IN THE DARK</h2>
+            <p class="section-subtitle">Subscribe to receive new collections and exclusive offers</p>
+            
+            <div class="contact-wrapper">
+                <!-- Newsletter Form -->
+                <div class="newsletter-section">
+                    <form class="newsletter-form" onsubmit="handleNewsletter(event)">
+                        <div class="form-group">
+                            <input type="email" class="newsletter-input" placeholder="Enter your email" required>
+                        </div>
+                        <button type="submit" class="newsletter-btn">SUBSCRIBE</button>
+                    </form>
+                    <p class="privacy-text">We respect your privacy. Unsubscribe at any time.</p>
+                </div>
+
+                <!-- Contact Form -->
+                <div class="contact-form-section">
+                    <h3 class="contact-form-title">GET IN TOUCH</h3>
+                    <form class="contact-form" onsubmit="handleContactForm(event)">
+                        <div class="form-group">
+                            <label for="contact-name">Your Name</label>
+                            <input type="text" id="contact-name" class="contact-input" placeholder="Enter your full name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="contact-email">Your Email</label>
+                            <input type="email" id="contact-email" class="contact-input" placeholder="Enter your email address" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="contact-message">Your Message</label>
+                            <textarea id="contact-message" class="contact-textarea" placeholder="Share your thoughts or inquiries" rows="6" required></textarea>
+                        </div>
+                        <button type="submit" class="contact-submit-btn">SEND MESSAGE</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>SHOP</h4>
+                <ul>
+                    <li><a href="#collections">New Arrivals</a></li>
+                    <li><a href="#collections">Best Sellers</a></li>
+                    <li><a href="#collections">Sale</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>SUPPORT</h4>
+                <ul>
+                    <li><a href="#contact">Contact Us</a></li>
+                    <li><a href="#">Shipping & Returns</a></li>
+                    <li><a href="#">FAQ</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>ABOUT</h4>
+                <ul>
+                    <li><a href="#about">About Rick Owens</a></li>
+                    <li><a href="#">Sustainability</a></li>
+                    <li><a href="#">Press</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>FOLLOW</h4>
+                <div class="social-links">
+                    <a href="#" target="_blank">Instagram</a>
+                    <a href="#" target="_blank">Twitter</a>
+                    <a href="#" target="_blank">Facebook</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Rick Owens. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Shopping Cart Sidebar -->
+    <div class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <h3>YOUR CART</h3>
+            <button class="close-btn" onclick="toggleCart()">×</button>
+        </div>
+        <div class="cart-items" id="cartItems"></div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Total:</span>
+                <span id="cartTotal">$0</span>
+            </div>
+            <button class="checkout-btn">PROCEED TO CHECKOUT</button>
+        </div>
+    </div>
+
+    <!-- Product Modal -->
+    <div class="modal" id="productModal">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeModal()">×</button>
+            <div class="modal-body">
+                <div class="modal-image" id="modalImage"></div>
+                <div class="modal-info">
+                    <h2 id="modalTitle"></h2>
+                    <p id="modalDescription"></p>
+                    <div class="modal-price">
+                        <span id="modalPrice"></span>
+                    </div>
+                    <div class="modal-options">
+                        <div class="size-selector">
+                            <label>Size:</label>
+                            <select id="sizeSelect">
+                                <option>XS</option>
+                                <option>S</option>
+                                <option>M</option>
+                                <option>L</option>
+                                <option>XL</option>
+                            </select>
+                        </div>
+                        <div class="quantity-selector">
+                            <label>Quantity:</label>
+                            <input type="number" id="quantityInput" min="1" value="1">
+                        </div>
+                    </div>
+                    <button class="add-to-cart-btn" onclick="addToCartFromModal()">ADD TO CART</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+   <!-- Cart Overlay -->
+    <div class="overlay" id="cartOverlay" onclick="toggleCart()"></div>
+    <div class="overlay" id="modalOverlay" onclick="closeModal()"></div>
+
+    <script src="scripts.js"></script>
+</body>
+</html>
